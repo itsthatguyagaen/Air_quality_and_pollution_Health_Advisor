@@ -18,6 +18,7 @@ A Python + Streamlit application that retrieves air-quality data from Open-Meteo
 - Regular-expression validation for location input
 - OOP with separate client, model, analyzer and storage classes
 
+
 ## Setup
 
 Create and activate your virtual environment, then:
